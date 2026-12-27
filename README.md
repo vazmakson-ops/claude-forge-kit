@@ -1,18 +1,28 @@
-# Costa Claude Kit
+<p align="center">
+  <img src="./logo.svg" alt="Claude Forge Kit" width="160" height="160">
+</p>
 
-![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-skills%20%2B%20agents-2E7CF6)
-![Sem telemetria](https://img.shields.io/badge/telemetria-nenhuma-graphite)
+<h1 align="center">Claude Forge Kit</h1>
 
-Skills e agents profissionais para o Claude Code, criados pela **Costa Labs Technology** a partir de prática real de produto: revisão que bloqueia regressão, segurança sem teatro, design premium e número honesto.
+<p align="center">
+  Skills e agents profissionais para o Claude Code.
+</p>
 
-Sem promessa mágica: isto é instrução bem escrita para o seu agente trabalhar com método. O resultado depende do seu projeto e da sua revisão.
+<p align="center">
+  <img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-blue">
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-skills%20%2B%20agents-2E7CF6">
+  <img alt="Sem telemetria" src="https://img.shields.io/badge/telemetria-nenhuma-graphite">
+</p>
+
+Um kit de instrução bem escrita para o seu agente trabalhar com método: revisão que bloqueia regressão, segurança sem teatro, design premium e número honesto.
+
+Sem promessa mágica: o resultado depende do seu projeto e da sua revisão.
 
 ## Instalação
 
 ```bash
-git clone https://github.com/vazmakson-ops/costa-claude-kit.git
-cd costa-claude-kit
+git clone https://github.com/vazmakson-ops/claude-forge-kit.git
+cd claude-forge-kit
 ./install.sh /caminho/do/seu/projeto
 ```
 

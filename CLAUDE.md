@@ -1,4 +1,4 @@
-# CLAUDE.md — modelo
+# CLAUDE.md — modelo do Claude Forge Kit
 ## Projeto
 Descreva produto, usuário e prioridade atual em três linhas.
 ## Regras

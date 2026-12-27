@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Claude Forge Kit</title>
+  <desc id="desc">Abstract geometric forge mark formed by interlocking angular shapes.</desc>
+  <defs>
+    <linearGradient id="metal" x1="80" y1="70" x2="430" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset="0.48" stop-color="#2E7CF6"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="330" y1="90" x2="430" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="36" y="36" width="440" height="440" rx="104" fill="#070B14"/>
+  <rect x="36" y="36" width="440" height="440" rx="104" fill="none" stroke="#263144" stroke-width="4"/>
+  <path d="M150 126h212l-42 72H196l-24 42 24 42h124l42 72H150l-58-114z" fill="url(#metal)"/>
+  <path d="M344 112l28 54 58 8-42 40 10 58-54-28-52 28 10-58-42-40 58-8z" fill="url(#spark)"/>
+  <circle cx="256" cy="256" r="34" fill="#070B14"/>
+  <circle cx="256" cy="256" r="16" fill="#E0F2FE"/>
+</svg>
