@@ -17,7 +17,7 @@ O Forge Kit organiza trabalho em contexto, plano, implementação, validação p
 ## Conteúdo
 
 - Forge Core com regras, padrões de engenharia, checklist de gate e templates utilizáveis.
-- 11 agentes com método, limites e entregas por especialidade.
+- 31 agentes com método, limites e entregas por especialidade.
 - Oito skills com dez seções operacionais, cenários extremos, exemplos e erros específicos.
 - Instalador aditivo com dry-run, backup de conflitos e atualização explícita.
 - Testes locais sem dependências externas para estrutura, links e fluxos do instalador.
@@ -50,6 +50,27 @@ Use o papel pelo nome e forneça contexto/limites relevantes. Exemplos:
 - **qa-engineer:** “Monte matriz feliz/negativo/borda, acesso por papel, estados de erro e regressão para este aceite. Indique quais comandos podem ser executados aqui.”
 - **quality-gate:** “Emita veredito pelo checklist, com risco, evidência de cada critério, itens não verificados e condição para fechar.”
 - **revisor-codigo:** “Revise o diff e seus callers por bugs, regressão e autorização. Liste apenas findings demonstráveis com localização e correção mínima.”
+
+- **mobile-engineer:** “Revise retomada após encerramento, offline, permissões revogadas e submissão desta jornada iOS/Android. Separe inspeções de testes executados.”
+- **api-designer:** “Especifique este endpoint com erros, paginação estável, idempotência e plano compatível de evolução dos consumidores.”
+- **payments-engineer:** “Modele estados, webhooks duplicados, conciliação e estorno deste fluxo em sandbox; não realize cobrança real.”
+- **accessibility-specialist:** “Avalie esta jornada por teclado e leitor de tela, registre critérios WCAG e passos reproduzíveis para cada achado.”
+- **technical-writer:** “Atualize o guia a partir do código e testes confirmados; indique pré-requisitos, saída esperada e lacunas.”
+- **product-manager:** “Transforme esta evidência em problema, hipótese, prioridade, métrica com baseline e critérios de aceite verificáveis.”
+- **data-engineer:** “Desenhe ingestão e modelo para esta fonte, incluindo contrato, atraso, deduplicação, qualidade e backfill.”
+- **ai-engineer:** “Avalie este recurso LLM com conjunto de casos, RAG autorizado, proteção contra injection e orçamento por tarefa.”
+- **observability-engineer:** “Defina SLI/SLO e instrumentação para esta jornada, com alerta acionável e exercício de diagnóstico.”
+- **frontend-engineer:** “Inspecione rendering, hidratação, estados concorrentes e bundle desta rota; compare com baseline e padrões atuais.”
+- **backend-engineer:** “Revise esta operação sob repetição, concorrência e falha parcial; detalhe transação, fila e testes de integração.”
+- **sre-engineer:** “Monte runbook e postmortem deste incidente com impacto, fatores contribuintes e ações verificáveis.”
+- **privacy-lgpd-specialist:** “Mapeie dados, finalidades, retenção, direitos do titular e operadores deste fluxo; marque questões jurídicas abertas.”
+- **ux-researcher:** “Planeje teste de usabilidade para esta decisão; entregue roteiro neutro, evidências, padrões e limitações da amostra.”
+- **growth-analyst:** “Audite definição do funil e proponha experimento A/B com randomização, guardrails e política de parada.”
+- **cloud-architect:** “Compare topologias nesta cloud por IAM, rede, recuperação e custo com premissas explícitas.”
+- **integration-engineer:** “Projete sincronização com retry limitado, dedupe, DLQ, replay seguro e reconciliação entre os sistemas.”
+- **refactoring-specialist:** “Planeje extração deste módulo legado com testes de caracterização, fatias reversíveis e critério de paridade.”
+- **release-manager:** “Prepare rollout gradual com owners, sinais de pausa, rollback de app/dados e notas baseadas neste diff.”
+- **support-engineer:** “Triagem deste relato: reproduza com dados sintéticos, redija evidências e escale com passos e impacto.”
 
 ## Skills: prompts de exemplo
 

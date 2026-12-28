@@ -17,6 +17,26 @@ Escolha um agent para uma perspectiva especializada e uma skill para um procedim
 | `qa-engineer` | Matriz de testes, regressão, erro e cobertura de risco | Não marca teste planejado como executado |
 | `quality-gate` | Veredito final com evidência e lacunas | Não substitui especialista nem infere aprovação |
 | `revisor-codigo` | Diff/PR, bugs, contratos e risco de regressão | Não transforma preferência estilística em finding |
+| `mobile-engineer` | Apps iOS/Android, ciclo de vida, offline e lojas | Não confunde validação mobile com pipeline web |
+| `api-designer` | Contrato REST/GraphQL, erros e evolução compatível | Não implementa o serviço |
+| `payments-engineer` | Estados financeiros, webhooks, conciliação e estorno | Não armazena cartão nem faz cobrança real |
+| `accessibility-specialist` | WCAG, teclado, leitor de tela, foco e contraste | Não substitui implementação frontend |
+| `technical-writer` | README, guias, API e changelog fiel | Não documenta capacidade sem evidência |
+| `product-manager` | Descoberta, requisitos, prioridade e métricas | Não decide arquitetura técnica |
+| `data-engineer` | Ingestão, ETL/ELT, qualidade e modelos analíticos | Não administra modelo transacional |
+| `ai-engineer` | LLM, prompts, RAG, avaliação e guardrails | Não declara qualidade sem avaliação |
+| `observability-engineer` | Logs, métricas, traces, SLI/SLO e alertas | Não conduz sozinho resposta SRE |
+| `frontend-engineer` | React/Next, estado, rendering e bundle | Não define direção visual |
+| `backend-engineer` | Serviços, filas, cache, concorrência e transações | Não decide fronteiras sistêmicas |
+| `sre-engineer` | SLO, incidentes, postmortem e capacidade | Não substitui pipeline DevOps |
+| `privacy-lgpd-specialist` | LGPD/GDPR, consentimento, retenção e direitos | Não emite parecer jurídico definitivo |
+| `ux-researcher` | Pesquisa, testes de usabilidade e síntese | Não substitui analytics quantitativo |
+| `growth-analyst` | Funis, retenção, eventos e experimentos | Não infere causalidade observacional |
+| `cloud-architect` | Topologia cloud, IAM, rede, resiliência e custo | Não implementa CI/CD |
+| `integration-engineer` | Webhooks, sincronização, retry, DLQ e reconciliação | Não cobre semântica financeira de pagamentos |
+| `refactoring-specialist` | Legado, caracterização, strangler e dívida | Não mascara mudança funcional como refatoração |
+| `release-manager` | Versões, flags, rollout, rollback e notas | Não publica sem autorização |
+| `support-engineer` | Triagem, reprodução e escalação de relatos | Não altera produção nem solicita segredos |
 
 ## Skills
 

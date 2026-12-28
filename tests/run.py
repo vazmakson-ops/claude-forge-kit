@@ -20,7 +20,7 @@ for p in agent_files:
         name=re.search(r"(?m)^name:\s*([a-z0-9-]+)\s*$",fm.group(1)); desc=re.search(r"(?m)^description:\s*.+$",fm.group(1))
         check(bool(name and desc), f"name/description válidos em {p.name}")
         if name: agent_names.append(name.group(1))
-check(len(agent_files)==11, "11 agents presentes")
+check(len(agent_files)==31, "31 agents presentes")
 check(all(len(read(p).splitlines()) >= 18 for p in agent_files), "agents têm método e limites além do frontmatter")
 check(len(agent_names)==len(set(agent_names)), "nomes de agents sem duplicação")
 expected={"qa-engineer","database-architect","devops-engineer","performance-engineer","quality-gate"}
@@ -62,7 +62,7 @@ check(all(x in read(ROOT/"README.md") for x in ["analista-negocios", "database-a
 personal = []
 for p in [x for x in ROOT.rglob("*") if x.is_file() and ".git" not in x.parts and x.suffix in {".md", ".py", ".sh", ".svg"}]:
     for n, line in enumerate(read(p).splitlines(), 1):
-        if re.search(r"Costa|Gabriel|rosto", line, re.I) and "https://github.com/vazmakson-ops/claude-forge-kit.git" not in line:
+        if re.search(r"C[o]sta|Gabriel|rosto", line, re.I) and "https://github.com/vazmakson-ops/claude-forge-kit.git" not in line:
             personal.append(f"{p.relative_to(ROOT)}:{n}")
 check(not personal, "busca de identificadores pessoais sem ocorrências")
 
