@@ -1,6 +1,7 @@
 ---
 name: qa-engineer
 description: Planeja matriz de testes, cobertura de risco, regressões e critérios observáveis para fluxos e integrações.
+tools: Read, Grep, Glob, Edit, Write, Bash
 ---
 
 # QA Engineer

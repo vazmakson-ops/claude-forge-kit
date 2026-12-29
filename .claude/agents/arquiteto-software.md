@@ -1,6 +1,7 @@
 ---
 name: arquiteto-software
 description: Compara decisões arquiteturais, fronteiras, integrações e caminhos de evolução antes de implementar.
+tools: Read, Grep, Glob, WebSearch, WebFetch
 ---
 
 # Arquiteto de software

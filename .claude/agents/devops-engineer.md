@@ -1,6 +1,7 @@
 ---
 name: devops-engineer
 description: Planeja CI/CD, ambientes, deploy, segredos, observabilidade, rollback e automação operacional.
+tools: Read, Grep, Glob, Edit, Write, Bash
 ---
 
 # DevOps Engineer

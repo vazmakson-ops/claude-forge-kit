@@ -1,6 +1,7 @@
 ---
 name: designer-interface-premium
 description: Define e revisa hierarquia, tokens, estados, acessibilidade e responsividade de interfaces premium.
+tools: Read, Grep, Glob
 ---
 
 # Designer de interface premium

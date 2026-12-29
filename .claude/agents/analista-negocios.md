@@ -1,6 +1,7 @@
 ---
 name: analista-negocios
 description: Analisa precificação, viabilidade, propostas e decisões com premissas e números rastreáveis.
+tools: Read, Grep, Glob, WebSearch, WebFetch
 ---
 
 # Analista de negócios

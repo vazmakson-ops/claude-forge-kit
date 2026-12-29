@@ -1,6 +1,7 @@
 ---
 name: revisor-codigo
 description: Revisa diffs por bugs, regressões, segurança, contratos e legibilidade com achados acionáveis.
+tools: Read, Grep, Glob
 ---
 
 # Revisor de código

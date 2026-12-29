@@ -50,6 +50,30 @@ Escolha um agent para uma perspectiva especializada e uma skill para um procedim
 | `negociacao-b2b` | Preparar descoberta, proposta ou negociação | Diagnóstico, escopo, premissas e próximo passo |
 | `prompt-implementacao` | Preparar tarefa delegável e verificável | Prompt com limite, aceite e validação |
 | `revisao-pr` | Revisar diff antes de integrar | Findings acionáveis, testes e recomendação |
+| `git-fluxo-seguro` | Branches, commits, PR e conflitos sem perder trabalho | Histórico limpo, sem segredo e sem force-push indevido |
+| `testes-automatizados` | Estratégia e escrita de testes que pegam regressão | Cobertura de risco, fixtures e flaky tratado |
+| `refatoracao-segura` | Melhorar código sem mudar comportamento | Caracterização, passos pequenos e prova de equivalência |
+| `performance-web` | Site lento ou orçamento de performance | Baseline, gargalo medido e ganho comprovado |
+| `acessibilidade-web` | Revisar/implementar acessibilidade WCAG | Teclado, foco, contraste e leitor de tela verificados |
+| `design-api-rest` | Projetar ou evoluir API REST | Contrato consistente, erros e versionamento |
+| `migracoes-banco-dados` | Alterar schema em produção | Expand/contract, backfill e rollback seguro |
+| `ci-cd-deploy` | Pipeline e publicação | Artefato imutável, smoke test e rollback |
+| `observabilidade-logs` | Logs, métricas, tracing e alertas | Sinal acionável sem vazar segredo/PII |
+| `seo-tecnico` | Indexação e descoberta orgânica | Canonical, sitemap e dados estruturados corretos |
+| `analytics-produto` | Eventos, funil e decisão com dado | Métrica definida, limite do dado declarado |
+| `pagamentos-checkout` | Checkout, webhook e reconciliação | Idempotência, estado consistente e estorno seguro |
+| `privacidade-lgpd` | Tratamento de dado pessoal | Base legal, minimização e direitos do titular |
+| `mobile-responsivo` | Interface em telas pequenas e toque | Larguras reais testadas, performance em aparelho fraco |
+| `design-system-componentes` | Tokens e componentes reutilizáveis | Estados, variantes e documentação viva |
+| `autenticacao-autorizacao` | Login, sessão e permissão | Sem IDOR, recuperação segura e MFA quando cabe |
+| `upload-arquivos-seguro` | Receber arquivo de usuário | Tipo real validado, quarentena e URL assinada |
+| `filas-jobs-background` | Trabalho assíncrono e retry | Idempotência, backoff e dead letter observável |
+| `gestao-dependencias` | Atualizar/remover dependências | Lockfile, CVE e licença sob controle |
+| `cache-estrategia` | Cachear sem servir dado errado | Invalidação, TTL e isolamento por usuário |
+| `feature-flags-rollout` | Lançar gradual e desligar rápido | Rollout, kill switch e flag morta removida |
+| `incident-response-postmortem` | Incidente em produção | Mitigação, comunicação e postmortem sem culpa |
+| `onboarding-projeto-legado` | Entrar em código desconhecido | Mapa, caracterização e primeira entrega pequena |
+| `backup-restore` | Backup e recuperação | Restore testado, RPO/RTO definidos |
 
 ## Core e uso rápido
 

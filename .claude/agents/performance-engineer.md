@@ -1,6 +1,7 @@
 ---
 name: performance-engineer
 description: Investiga gargalos de front-end, back-end, consultas e recursos por medição comparável.
+tools: Read, Grep, Glob
 ---
 
 # Performance Engineer

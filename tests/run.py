@@ -26,8 +26,25 @@ check(len(agent_names)==len(set(agent_names)), "nomes de agents sem duplicação
 expected={"qa-engineer","database-architect","devops-engineer","performance-engineer","quality-gate"}
 check(expected.issubset(set(agent_names)), "cinco novos agents do inventário")
 
+# Ferramentas por papel: allowlist explícita em todo agent; quem revisa, avalia
+# segurança ou emite veredito é somente leitura por construção. Bash conta como
+# escrita (altera arquivos via shell), então também fica fora desses papéis.
+KNOWN_TOOLS={"Read","Grep","Glob","Edit","Write","Bash","WebSearch","WebFetch","NotebookEdit"}
+WRITE_TOOLS={"Edit","Write","Bash","NotebookEdit"}
+READ_ONLY_AGENTS={"accessibility-specialist","analista-negocios","arquiteto-software","cloud-architect","designer-interface-premium","engenheiro-produto","especialista-seguranca","growth-analyst","performance-engineer","privacy-lgpd-specialist","product-manager","quality-gate","release-manager","revisor-codigo","ux-researcher"}
+agent_tools={}
+for p in agent_files:
+    fm=re.match(r"\A---\n(.*?)\n---\n",read(p),re.S)
+    tools_line=re.search(r"(?m)^tools:\s*(.+)$",fm.group(1)) if fm else None
+    tools=[t.strip() for t in tools_line.group(1).split(",")] if tools_line else []
+    agent_tools[p.stem]=tools
+    check(bool(tools) and all(t in KNOWN_TOOLS for t in tools), f"tools declaradas e conhecidas em {p.name}")
+    check("Read" in tools, f"agent {p.name} lê o contexto antes de agir")
+check(all(not (WRITE_TOOLS & set(agent_tools[name])) for name in READ_ONLY_AGENTS), "agents de revisão/segurança/qualidade sem ferramenta de escrita")
+check(all(name in agent_tools for name in READ_ONLY_AGENTS), "inventário de agents somente leitura confere com os arquivos")
+
 skill_dirs=sorted(p for p in (ROOT/".claude/skills").iterdir() if p.is_dir())
-check(len(skill_dirs)==8, "oito skills presentes")
+check(len(skill_dirs)==32, "32 skills presentes")
 orch=read(ROOT/".claude/core/orchestration/orquestracao.md") if (ROOT/".claude/core/orchestration/orquestracao.md").exists() else ""
 check(all(x in orch for x in ["só planeja","contexto limpo","Contrato de relatório","replanej","portão de autorização"]), "padrão de orquestração presente no Core")
 check((ROOT/".claude/core/templates/brief-delegacao.md").exists(), "template de brief de delegação presente")

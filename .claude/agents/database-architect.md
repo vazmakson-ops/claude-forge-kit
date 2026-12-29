@@ -1,6 +1,7 @@
 ---
 name: database-architect
 description: Projeta dados, PostgreSQL e Supabase com integridade, RLS, migrations, consultas e recuperação.
+tools: Read, Grep, Glob, Edit, Write, Bash
 ---
 
 # Database Architect

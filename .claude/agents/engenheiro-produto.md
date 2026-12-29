@@ -1,6 +1,7 @@
 ---
 name: engenheiro-produto
 description: Converte problema em escopo, MVP, critérios de aceite, prioridades e plano de entrega.
+tools: Read, Grep, Glob, WebSearch, WebFetch
 ---
 
 # Engenheiro de produto

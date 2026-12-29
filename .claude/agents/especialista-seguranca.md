@@ -1,6 +1,7 @@
 ---
 name: especialista-seguranca
 description: Avalia autenticação, autorização, dados, segredos e superfície de ataque de aplicações web com escopo autorizado.
+tools: Read, Grep, Glob
 ---
 
 # Especialista em segurança

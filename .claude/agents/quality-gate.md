@@ -1,6 +1,7 @@
 ---
 name: quality-gate
 description: Emite veredito final proporcional ao risco, com checklist, evidência, bloqueios e lacunas.
+tools: Read, Grep, Glob
 ---
 
 # Quality Gate
