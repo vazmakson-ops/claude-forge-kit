@@ -28,6 +28,9 @@ check(expected.issubset(set(agent_names)), "cinco novos agents do inventário")
 
 skill_dirs=sorted(p for p in (ROOT/".claude/skills").iterdir() if p.is_dir())
 check(len(skill_dirs)==8, "oito skills presentes")
+orch=read(ROOT/".claude/core/orchestration/orquestracao.md") if (ROOT/".claude/core/orchestration/orquestracao.md").exists() else ""
+check(all(x in orch for x in ["só planeja","contexto limpo","Contrato de relatório","replanej","portão de autorização"]), "padrão de orquestração presente no Core")
+check((ROOT/".claude/core/templates/brief-delegacao.md").exists(), "template de brief de delegação presente")
 section_names=["Objetivo","Quando utilizar","Contexto necessário","Processo de execução","Regras obrigatórias","Casos extremos","Critérios de qualidade","Exemplos práticos","Formato de entrega","Erros a evitar"]
 for d in skill_dirs:
     p=d/"SKILL.md"; s=read(p) if p.is_file() else ""

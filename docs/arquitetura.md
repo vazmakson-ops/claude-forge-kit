@@ -8,7 +8,8 @@ Projeto consumidor
     ├── .claude/core/rules/         governança transversal
     ├── .claude/core/standards/     padrões de engenharia
     ├── .claude/core/quality-gates/ checklist e vereditos
-    ├── .claude/core/templates/     contexto, ADR, relatório
+    ├── .claude/core/orchestration/ chefe que só planeja, brief e retorno
+    ├── .claude/core/templates/     contexto, ADR, brief, relatório
     ├── .claude/core/decisions/     decisões duráveis do kit
     ├── .claude/agents/             11 papéis especializados
     └── .claude/skills/             8 procedimentos acionáveis
@@ -27,7 +28,7 @@ Agents definem foco e limites de um papel (por exemplo, QA ou Database Architect
 
 1. Registrar objetivo, fatos, hipóteses, restrições e aceite no contexto.
 2. Ler as instruções e contratos adjacentes; dimensionar risco por impacto, alcance e reversibilidade.
-3. Escolher agente/skill conforme o problema e preparar plano mínimo com evidência esperada.
+3. Escolher agente/skill conforme o problema e preparar plano mínimo com evidência esperada. Com várias etapas, o orquestrador só planeja: delega cada etapa com brief de contexto limpo (`.claude/core/orchestration/orquestracao.md`), lê o relatório de retorno e replaneja a partir das falhas em vez de repetir a tentativa.
 4. Implementar ou analisar dentro do escopo e preservar contratos não afetados.
 5. Rodar validação autorizada proporcional; registrar comando e saída real, além de lacunas.
 6. Revisar diff, documentação, dados, segurança e efeitos colaterais pertinentes.

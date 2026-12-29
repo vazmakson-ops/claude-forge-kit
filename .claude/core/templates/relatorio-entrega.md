@@ -20,6 +20,11 @@
 - Migração, backup, reversão ou efeito colateral:
 - Segredos/dados pessoais: [como foi evitada exposição, sem reproduzir valores]
 
+## Falhas e replanejamento
+- Tentativa que falhou: [etapa, sintoma, causa provável]
+- O que muda na próxima tentativa: [brief, especialista, ferramenta ou ordem] — repetir igual não é plano.
+- Aprendizado durável: [regra/template/ADR criado ou “nenhum”]
+
 ## Limitações e pendências
 - Não verificado: [item, razão, impacto]
 - Risco residual: [impacto e mitigação]

@@ -56,6 +56,7 @@ Escolha um agent para uma perspectiva especializada e uma skill para um procedim
 - [Regras gerais](../.claude/core/rules/gerais.md): etapas e evidência transversal.
 - [Padrões de engenharia](../.claude/core/standards/engenharia.md): implementação, segurança, dados, UI e testes.
 - [Quality Gate](../.claude/core/quality-gates/quality-gate.md): checklist, proporcionalidade e veredito.
-- [Templates](../.claude/core/templates/): contexto, ADR e relatório.
+- [Orquestração](../.claude/core/orchestration/orquestracao.md): chefe que só planeja, brief de contexto limpo, contrato de retorno, replanejamento por falha e portão de autorização.
+- [Templates](../.claude/core/templates/): contexto, ADR, brief de delegação e relatório.
 
 Comece por contexto → escolha papel/procedimento → defina aceite → valide → gate. Consulte [arquitetura](arquitetura.md) e [compatibilidade](compatibilidade.md) para limites do pacote.

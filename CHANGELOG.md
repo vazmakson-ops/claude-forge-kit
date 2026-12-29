@@ -2,6 +2,10 @@
 
 Este projeto segue versionamento semântico.
 
+## Não lançado
+
+- Adicionado padrão de orquestração no Core (`.claude/core/orchestration/orquestracao.md`): orquestrador que só planeja, especialistas com contexto limpo e isolamento por etapa, brief de delegação, contrato de relatório com evidência e falhas, replanejamento sem repetir tentativa e portão de autorização antes de ação sensível/externa. Template de brief e seção de falhas no relatório de entrega.
+
 ## 2.1.0 — 2026-12-28
 
 - Adicionados 20 agentes especializados (31 no total), com métodos operacionais, fronteiras explícitas, critérios de entrega e Quality Gate proporcional ao risco.
